@@ -3,48 +3,41 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MBV Holdings | Strategic Investment & Growth</title>
+  <title>MBV Capital</title>
   <link rel="stylesheet" href="style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
 </head>
 <body>
 
   <!-- NAV -->
   <nav class="nav" id="navbar">
     <div class="container nav__inner">
-      <a href="#" class="nav__logo">
-        <span class="logo-mark">MBV</span>
-        <span class="logo-text">Holdings</span>
-      </a>
+      <a href="#home" class="nav__logo">MBV Capital</a>
       <ul class="nav__links">
+        <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
-        <li><a href="#sectors">Sectors</a></li>
         <li><a href="#portfolio">Portfolio</a></li>
-        <li><a href="#team">Leadership</a></li>
-        <li><a href="#contact" class="btn btn--nav">Contact Us</a></li>
+        <li><a href="#contact" class="btn btn--nav">Contact</a></li>
       </ul>
-      <button class="nav__burger" id="burger" aria-label="Toggle menu">
+      <button class="nav__burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
   </nav>
 
-  <!-- HERO -->
+  <!-- LANDING -->
   <section class="hero" id="home">
     <div class="hero__bg"></div>
     <div class="container hero__content">
-      <p class="hero__eyebrow">Strategic Investment &amp; Growth</p>
-      <h1 class="hero__title">Building Value.<br/>Creating Legacy.</h1>
+      <p class="hero__eyebrow">MBV Capital</p>
+      <h1 class="hero__title">We back the<br />bold.</h1>
       <p class="hero__subtitle">
-        MBV Holdings is a diversified investment group committed to long-term
-        value creation across multiple high-growth sectors.
+        A holding company investing in exceptional founders building
+        enduring businesses across technology, real estate, and beyond.
       </p>
-      <div class="hero__actions">
-        <a href="#portfolio" class="btn btn--primary">Our Portfolio</a>
-        <a href="#about" class="btn btn--outline">Learn More</a>
-      </div>
+      <a href="#portfolio" class="btn btn--primary">View Portfolio</a>
     </div>
     <div class="hero__scroll-hint">
       <span>Scroll</span>
@@ -52,121 +45,59 @@
     </div>
   </section>
 
-  <!-- STATS STRIP -->
-  <section class="stats-strip">
-    <div class="container stats-strip__grid">
-      <div class="stat">
-        <span class="stat__num" data-target="2.4">0</span><span class="stat__unit">B+</span>
-        <p class="stat__label">Assets Under Management</p>
-      </div>
-      <div class="stat">
-        <span class="stat__num" data-target="18">0</span><span class="stat__unit">+</span>
-        <p class="stat__label">Portfolio Companies</p>
-      </div>
-      <div class="stat">
-        <span class="stat__num" data-target="12">0</span><span class="stat__unit">+</span>
-        <p class="stat__label">Countries of Operation</p>
-      </div>
-      <div class="stat">
-        <span class="stat__num" data-target="30">0</span><span class="stat__unit">+</span>
-        <p class="stat__label">Years of Excellence</p>
-      </div>
-    </div>
-  </section>
-
   <!-- ABOUT -->
   <section class="about section" id="about">
-    <div class="container about__grid">
-      <div class="about__visual">
-        <div class="about__img-wrap">
-          <div class="about__img-bg"></div>
-          <div class="about__img-card">
-            <p class="about__img-card-year">Est. 1994</p>
-            <p class="about__img-card-text">Three decades of disciplined capital allocation</p>
+    <div class="container about__inner">
+      <div class="about__header">
+        <p class="section-eyebrow">About</p>
+        <h2 class="section-title">Built for the<br />long term.</h2>
+      </div>
+      <div class="about__body">
+        <p>
+          MBV Capital is a privately held investment company with a singular
+          focus: identifying and nurturing businesses with the potential to
+          define their industries. We bring capital, conviction, and
+          decades of operational experience to every partnership.
+        </p>
+        <p>
+          We don't chase trends. We seek fundamentals — exceptional
+          leadership, durable competitive advantages, and markets worth
+          winning. Our partners receive more than capital; they receive an
+          unwavering commitment to their success.
+        </p>
+
+        <div class="about__stats">
+          <div class="stat">
+            <span class="stat__num" data-target="15">0</span><span class="stat__unit">+</span>
+            <p class="stat__label">Portfolio Companies</p>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-target="500">0</span><span class="stat__unit">M+</span>
+            <p class="stat__label">Capital Deployed</p>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-target="20">0</span><span class="stat__unit">+</span>
+            <p class="stat__label">Years of Experience</p>
           </div>
         </div>
       </div>
-      <div class="about__copy">
-        <p class="section-eyebrow">Who We Are</p>
-        <h2 class="section-title">A Legacy of <em>Disciplined</em> Investment</h2>
-        <p>
-          MBV Holdings was founded on the principle that patient, value-oriented
-          investing — combined with active operational stewardship — creates
-          enduring wealth for shareholders and communities alike.
-        </p>
-        <p>
-          We partner with exceptional management teams, provide long-term capital,
-          and leverage our global network to unlock growth. Our approach is
-          grounded in rigorous analysis, integrity, and a relentless focus on
-          sustainable returns.
-        </p>
-        <ul class="about__pillars">
-          <li>
-            <span class="pillar-icon">&#9632;</span>
-            <div>
-              <strong>Long-Term Perspective</strong>
-              <p>We invest with a multi-decade horizon, not a quarterly mindset.</p>
-            </div>
-          </li>
-          <li>
-            <span class="pillar-icon">&#9632;</span>
-            <div>
-              <strong>Operational Excellence</strong>
-              <p>Active collaboration with portfolio leadership to drive performance.</p>
-            </div>
-          </li>
-          <li>
-            <span class="pillar-icon">&#9632;</span>
-            <div>
-              <strong>Global Network</strong>
-              <p>Relationships across 12 countries and 4 continents.</p>
-            </div>
-          </li>
-        </ul>
-      </div>
     </div>
-  </section>
 
-  <!-- SECTORS -->
-  <section class="sectors section" id="sectors">
-    <div class="container">
-      <p class="section-eyebrow text-center">What We Do</p>
-      <h2 class="section-title text-center">Our Investment <em>Sectors</em></h2>
-      <p class="section-intro text-center">
-        We allocate capital across diversified, high-conviction sectors where
-        MBV Holdings can add strategic value beyond mere financial investment.
-      </p>
-      <div class="sectors__grid">
-        <div class="sector-card">
-          <div class="sector-card__icon">&#128178;</div>
-          <h3>Financial Services</h3>
-          <p>Banking, insurance, and fintech platforms serving emerging and developed markets.</p>
-        </div>
-        <div class="sector-card">
-          <div class="sector-card__icon">&#127963;</div>
-          <h3>Real Estate</h3>
-          <p>Commercial, residential, and logistics properties in key economic corridors.</p>
-        </div>
-        <div class="sector-card">
-          <div class="sector-card__icon">&#9881;</div>
-          <h3>Industrial &amp; Manufacturing</h3>
-          <p>Precision manufacturing, supply-chain infrastructure, and industrial technology.</p>
-        </div>
-        <div class="sector-card">
-          <div class="sector-card__icon">&#128187;</div>
-          <h3>Technology</h3>
-          <p>Enterprise software, data infrastructure, and digital transformation ventures.</p>
-        </div>
-        <div class="sector-card">
-          <div class="sector-card__icon">&#127807;</div>
-          <h3>Healthcare &amp; Life Sciences</h3>
-          <p>Hospitals, diagnostics, pharmaceuticals, and health-tech innovators.</p>
-        </div>
-        <div class="sector-card">
-          <div class="sector-card__icon">&#9889;</div>
-          <h3>Energy &amp; Sustainability</h3>
-          <p>Renewable energy generation, grid modernisation, and clean-tech ventures.</p>
-        </div>
+    <div class="container values__grid">
+      <div class="value-card">
+        <span class="value-num">01</span>
+        <h3>Conviction</h3>
+        <p>We invest with high concentration and deep commitment. When we believe in a business, we go all in.</p>
+      </div>
+      <div class="value-card">
+        <span class="value-num">02</span>
+        <h3>Partnership</h3>
+        <p>Our relationships extend beyond the term sheet. We are operators first, investors second.</p>
+      </div>
+      <div class="value-card">
+        <span class="value-num">03</span>
+        <h3>Patience</h3>
+        <p>Enduring businesses are not built in quarters. We measure success in decades, not cycles.</p>
       </div>
     </div>
   </section>
@@ -174,251 +105,129 @@
   <!-- PORTFOLIO -->
   <section class="portfolio section" id="portfolio">
     <div class="container">
-      <p class="section-eyebrow text-center">Portfolio Highlights</p>
-      <h2 class="section-title text-center">Companies We Back</h2>
-      <div class="portfolio__grid">
-        <article class="portfolio-card">
-          <div class="portfolio-card__badge">Financial Services</div>
-          <h3>Nexum Capital</h3>
-          <p>A pan-African banking and payment infrastructure serving 4M+ customers.</p>
-          <span class="portfolio-card__tag">Since 2008</span>
-        </article>
-        <article class="portfolio-card">
-          <div class="portfolio-card__badge">Technology</div>
-          <h3>Veridian Systems</h3>
-          <p>Enterprise cloud ERP solutions deployed across 600+ mid-market clients globally.</p>
-          <span class="portfolio-card__tag">Since 2015</span>
-        </article>
-        <article class="portfolio-card">
-          <div class="portfolio-card__badge">Real Estate</div>
-          <h3>Meridian Property Group</h3>
-          <p>Premium commercial and mixed-use developments in 7 metropolitan markets.</p>
-          <span class="portfolio-card__tag">Since 2003</span>
-        </article>
-        <article class="portfolio-card">
-          <div class="portfolio-card__badge">Energy</div>
-          <h3>SolarVast</h3>
-          <p>Utility-scale solar and storage projects with 1.2 GW of installed capacity.</p>
-          <span class="portfolio-card__tag">Since 2019</span>
-        </article>
-        <article class="portfolio-card">
-          <div class="portfolio-card__badge">Healthcare</div>
-          <h3>MedCore Diagnostics</h3>
-          <p>Next-gen diagnostic lab network providing affordable precision medicine.</p>
-          <span class="portfolio-card__tag">Since 2017</span>
-        </article>
-        <article class="portfolio-card">
-          <div class="portfolio-card__badge">Industrial</div>
-          <h3>Kairos Manufacturing</h3>
-          <p>Precision aerospace components manufacturer with ISO AS9100 certification.</p>
-          <span class="portfolio-card__tag">Since 2011</span>
-        </article>
+      <div class="portfolio__header">
+        <p class="section-eyebrow">Portfolio</p>
+        <h2 class="section-title">Companies we<br />believe in.</h2>
+        <p class="portfolio__intro">
+          A curated collection of businesses where we have deployed
+          capital and conviction. Each represents a long-term partnership.
+        </p>
       </div>
-    </div>
-  </section>
 
-  <!-- APPROACH -->
-  <section class="approach section">
-    <div class="container approach__inner">
-      <div class="approach__copy">
-        <p class="section-eyebrow">How We Invest</p>
-        <h2 class="section-title">Our Investment <em>Process</em></h2>
-        <ol class="approach__steps">
-          <li>
-            <span class="step-num">01</span>
-            <div>
-              <strong>Origination &amp; Screening</strong>
-              <p>Proprietary deal flow through our global network and sector specialists.</p>
-            </div>
-          </li>
-          <li>
-            <span class="step-num">02</span>
-            <div>
-              <strong>Deep Due Diligence</strong>
-              <p>Financial, operational, ESG and legal analysis before any capital commitment.</p>
-            </div>
-          </li>
-          <li>
-            <span class="step-num">03</span>
-            <div>
-              <strong>Value Creation Plan</strong>
-              <p>100-day plan developed with management to set clear strategic milestones.</p>
-            </div>
-          </li>
-          <li>
-            <span class="step-num">04</span>
-            <div>
-              <strong>Active Partnership</strong>
-              <p>Ongoing board participation, operational support and network access.</p>
-            </div>
-          </li>
-          <li>
-            <span class="step-num">05</span>
-            <div>
-              <strong>Responsible Exit</strong>
-              <p>Thoughtful exit strategies that preserve the company's long-term trajectory.</p>
-            </div>
-          </li>
-        </ol>
+      <div class="portfolio__filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="technology">Technology</button>
+        <button class="filter-btn" data-filter="real-estate">Real Estate</button>
+        <button class="filter-btn" data-filter="consumer">Consumer</button>
       </div>
-      <div class="approach__visual">
-        <div class="approach__circle-outer">
-          <div class="approach__circle-inner">
-            <p class="approach__circle-label">Value-Driven</p>
-            <p class="approach__circle-sub">Investment Philosophy</p>
+
+      <div class="portfolio__grid" id="portfolioGrid">
+
+        <article class="portfolio-card" data-category="technology">
+          <div class="portfolio-card__top">
+            <span class="portfolio-card__badge">Technology</span>
+            <span class="portfolio-card__stage">Growth</span>
           </div>
-        </div>
-      </div>
-    </div>
-  </section>
+          <h3>Apex Systems</h3>
+          <p>Enterprise infrastructure software powering the next generation of cloud-native operations.</p>
+          <div class="portfolio-card__foot">
+            <span class="portfolio-card__year">Since 2019</span>
+            <span class="portfolio-card__arrow" aria-hidden="true">→</span>
+          </div>
+        </article>
 
-  <!-- TEAM -->
-  <section class="team section" id="team">
-    <div class="container">
-      <p class="section-eyebrow text-center">Leadership</p>
-      <h2 class="section-title text-center">The People Behind <em>MBV</em></h2>
-      <div class="team__grid">
-        <div class="team-card">
-          <div class="team-card__avatar team-card__avatar--1"></div>
-          <h3>Marcus B. Vance</h3>
-          <p class="team-card__role">Founder &amp; Chairman</p>
-          <p class="team-card__bio">30 years of investment leadership across four continents and multiple economic cycles.</p>
-        </div>
-        <div class="team-card">
-          <div class="team-card__avatar team-card__avatar--2"></div>
-          <h3>Elena Rossetti</h3>
-          <p class="team-card__role">Chief Executive Officer</p>
-          <p class="team-card__bio">Former Managing Director at Goldman Sachs; specialist in cross-border M&amp;A and growth equity.</p>
-        </div>
-        <div class="team-card">
-          <div class="team-card__avatar team-card__avatar--3"></div>
-          <h3>David Okonkwo</h3>
-          <p class="team-card__role">Chief Investment Officer</p>
-          <p class="team-card__bio">Led $6B+ in transactions across financial services, tech, and energy sectors globally.</p>
-        </div>
-        <div class="team-card">
-          <div class="team-card__avatar team-card__avatar--4"></div>
-          <h3>Sophia Chen</h3>
-          <p class="team-card__role">Head of Technology Investments</p>
-          <p class="team-card__bio">Ex-Google Ventures; identified and backed 9 unicorn-stage technology companies.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+        <article class="portfolio-card" data-category="real-estate">
+          <div class="portfolio-card__top">
+            <span class="portfolio-card__badge">Real Estate</span>
+            <span class="portfolio-card__stage">Mature</span>
+          </div>
+          <h3>Meridian Properties</h3>
+          <p>Premium commercial and mixed-use development across high-growth metropolitan corridors.</p>
+          <div class="portfolio-card__foot">
+            <span class="portfolio-card__year">Since 2015</span>
+            <span class="portfolio-card__arrow" aria-hidden="true">→</span>
+          </div>
+        </article>
 
-  <!-- CTA BANNER -->
-  <section class="cta-banner">
-    <div class="container cta-banner__inner">
-      <h2>Ready to Grow Together?</h2>
-      <p>Whether you're seeking capital, a strategic partner, or an investment opportunity, we'd like to hear from you.</p>
-      <a href="#contact" class="btn btn--primary btn--lg">Get In Touch</a>
+        <article class="portfolio-card" data-category="technology">
+          <div class="portfolio-card__top">
+            <span class="portfolio-card__badge">Technology</span>
+            <span class="portfolio-card__stage">Early</span>
+          </div>
+          <h3>Crestline AI</h3>
+          <p>Applied intelligence platforms transforming decision-making in financial services.</p>
+          <div class="portfolio-card__foot">
+            <span class="portfolio-card__year">Since 2022</span>
+            <span class="portfolio-card__arrow" aria-hidden="true">→</span>
+          </div>
+        </article>
+
+        <article class="portfolio-card" data-category="consumer">
+          <div class="portfolio-card__top">
+            <span class="portfolio-card__badge">Consumer</span>
+            <span class="portfolio-card__stage">Growth</span>
+          </div>
+          <h3>Vela Brands</h3>
+          <p>A portfolio of premium consumer brands redefining quality and experience in everyday life.</p>
+          <div class="portfolio-card__foot">
+            <span class="portfolio-card__year">Since 2020</span>
+            <span class="portfolio-card__arrow" aria-hidden="true">→</span>
+          </div>
+        </article>
+
+        <article class="portfolio-card" data-category="real-estate">
+          <div class="portfolio-card__top">
+            <span class="portfolio-card__badge">Real Estate</span>
+            <span class="portfolio-card__stage">Growth</span>
+          </div>
+          <h3>Summit REIT</h3>
+          <p>Institutional-grade residential and logistics assets in strategically selected markets.</p>
+          <div class="portfolio-card__foot">
+            <span class="portfolio-card__year">Since 2018</span>
+            <span class="portfolio-card__arrow" aria-hidden="true">→</span>
+          </div>
+        </article>
+
+        <article class="portfolio-card" data-category="technology">
+          <div class="portfolio-card__top">
+            <span class="portfolio-card__badge">Technology</span>
+            <span class="portfolio-card__stage">Growth</span>
+          </div>
+          <h3>Forge Analytics</h3>
+          <p>Data intelligence tools enabling mid-market companies to compete at enterprise scale.</p>
+          <div class="portfolio-card__foot">
+            <span class="portfolio-card__year">Since 2021</span>
+            <span class="portfolio-card__arrow" aria-hidden="true">→</span>
+          </div>
+        </article>
+
+      </div>
     </div>
   </section>
 
   <!-- CONTACT -->
   <section class="contact section" id="contact">
-    <div class="container contact__grid">
-      <div class="contact__info">
-        <p class="section-eyebrow">Contact</p>
-        <h2 class="section-title">Let's Start a <em>Conversation</em></h2>
-        <p>Our team is available to discuss investment opportunities, partnerships, and general inquiries.</p>
-        <ul class="contact__details">
-          <li>
-            <span class="contact__icon">&#128205;</span>
-            <div>
-              <strong>Headquarters</strong>
-              <p>One Financial Plaza, 47th Floor<br/>New York, NY 10005, USA</p>
-            </div>
-          </li>
-          <li>
-            <span class="contact__icon">&#128222;</span>
-            <div>
-              <strong>Phone</strong>
-              <p>+1 (212) 555-0190</p>
-            </div>
-          </li>
-          <li>
-            <span class="contact__icon">&#9993;</span>
-            <div>
-              <strong>Email</strong>
-              <p>info@mbvholdings.com</p>
-            </div>
-          </li>
-        </ul>
-      </div>
-      <form class="contact__form" id="contactForm" novalidate>
-        <div class="form-row">
-          <div class="form-group">
-            <label for="fname">First Name</label>
-            <input type="text" id="fname" name="fname" placeholder="Jane" required />
-          </div>
-          <div class="form-group">
-            <label for="lname">Last Name</label>
-            <input type="text" id="lname" name="lname" placeholder="Smith" required />
-          </div>
-        </div>
-        <div class="form-group">
-          <label for="email">Email Address</label>
-          <input type="email" id="email" name="email" placeholder="jane@company.com" required />
-        </div>
-        <div class="form-group">
-          <label for="subject">Subject</label>
-          <select id="subject" name="subject">
-            <option value="">Select a topic</option>
-            <option>Investment Opportunity</option>
-            <option>Partnership Inquiry</option>
-            <option>General Information</option>
-            <option>Media &amp; Press</option>
-          </select>
-        </div>
-        <div class="form-group">
-          <label for="message">Message</label>
-          <textarea id="message" name="message" rows="5" placeholder="Tell us about your inquiry..." required></textarea>
-        </div>
-        <button type="submit" class="btn btn--primary btn--full">Send Message</button>
-        <p class="form-notice" id="formNotice"></p>
-      </form>
+    <div class="container contact__inner">
+      <p class="section-eyebrow">Contact</p>
+      <h2 class="contact__title">Let's build<br />something lasting.</h2>
+      <p class="contact__sub">
+        If you are a founder, operator, or co-investor who shares our
+        values, we want to hear from you.
+      </p>
+      <a href="mailto:inquiries@mbvcapital.com" class="btn btn--primary">Get in Touch</a>
     </div>
   </section>
 
   <!-- FOOTER -->
   <footer class="footer">
     <div class="container footer__inner">
-      <div class="footer__brand">
-        <span class="logo-mark">MBV</span>
-        <span class="logo-text">Holdings</span>
-        <p>Building value. Creating legacy.<br/>Since 1994.</p>
-      </div>
-      <div class="footer__links">
-        <h4>Company</h4>
-        <ul>
-          <li><a href="#about">About Us</a></li>
-          <li><a href="#sectors">Sectors</a></li>
-          <li><a href="#portfolio">Portfolio</a></li>
-          <li><a href="#team">Leadership</a></li>
-        </ul>
-      </div>
-      <div class="footer__links">
-        <h4>Legal</h4>
-        <ul>
-          <li><a href="#">Privacy Policy</a></li>
-          <li><a href="#">Terms of Use</a></li>
-          <li><a href="#">Disclaimer</a></li>
-        </ul>
-      </div>
-      <div class="footer__links">
-        <h4>Connect</h4>
-        <ul>
-          <li><a href="#">LinkedIn</a></li>
-          <li><a href="#">Twitter / X</a></li>
-          <li><a href="#contact">Contact Us</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer__bottom">
-      <div class="container">
-        <p>&copy; 2026 MBV Holdings. All rights reserved.</p>
-      </div>
+      <span class="footer__logo">MBV Capital</span>
+      <p class="footer__copy">&copy; 2026 MBV Capital. All rights reserved.</p>
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+      </nav>
     </div>
   </footer>
 
